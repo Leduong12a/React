@@ -1,0 +1,55 @@
+/* Toàn trang full màn hình */
+.notfound-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #f8f9fa;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Số 404 lớn */
+.notfound-container h1 {
+  font-size: 10rem;
+  font-weight: 900;
+  color: #ff6b6b;
+  margin: 0;
+  letter-spacing: 10px;
+}
+
+/* Dòng chữ 'Page Not Found' */
+.notfound-container h2 {
+  font-size: 2rem;
+  margin: 20px 0;
+  font-weight: 600;
+}
+
+/* Mô tả thêm */
+.notfound-container p {
+  font-size: 1.1rem;
+  color: #666;
+  max-width: 400px;
+  margin: 0 auto 30px;
+}
+
+/* Nút quay lại trang chủ */
+.notfound-container a {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #ff6b6b;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 5px 15px rgba(255,107,107,0.4);
+}
+
+.notfound-container a:hover {
+  background-color: #ff3b3b;
+  box-shadow: 0 8px 20px rgba(255,59,59,0.6);
+}
